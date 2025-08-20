@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter 💱</title>
+  <link rel="stylesheet" href="currency.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="top-actions">
+      <button class="dark-toggle">🌙 Toggle Dark</button>
+      <button class="copy-btn">📋 Copy Result</button>
+    </div>
+
+    <h1>💱 Currency Converter</h1>
+    
+    <div class="inputs">
+      <input type="number" id="amount" placeholder="Enter amount" value="1">
+      <div class="flags">
+        <img id="from-flag" src="https://flagcdn.com/us.svg">
+        <select id="from"></select>
+      </div>
+      <button id="swap">🔄</button>
+      <div class="flags">
+        <img id="to-flag" src="https://flagcdn.com/in.svg">
+        <select id="to"></select>
+      </div>
+    </div>
+
+    <button onclick="convert()">Convert</button>
+    <div class="result" id="result">Result will appear here</div>
+    <div id="rate-info"></div>
+
+    <canvas id="chart" width="400" height="200"></canvas>
+  </div>
+
+  <script src="currency.js"></script>
+</body>
+</html>
